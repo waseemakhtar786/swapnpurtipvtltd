@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swapnpurti Cars Pvt. Ltd. | Pune</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Basic Styling */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa; /* Lighter gray background */
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: #1a2533; /* Dark Blue Header */
+            color: #fff;
+            padding: 1.5rem 0;
+            text-align: center;
+            border-bottom: 4px solid #e4002b; /* Red Accent Line */
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            font-weight: 700;
+        }
+        header p {
+            margin: 0.2rem 0 0;
+            font-size: 1.2rem;
+            color: #e0e0e0;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #2c3e50;
+            padding: 0.8rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+        }
+        nav a {
+            color: white;
+            padding: 0.8rem 1.5rem;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            border-radius: 5px;
+        }
+        nav a:hover {
+            background-color: #e4002b; /* Red hover effect */
+        }
+
+        /* General Container and Section Styling */
+        .container {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .section {
+            padding: 50px 30px;
+            margin-bottom: 30px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        .section h2 {
+            text-align: center;
+            color: #1a2533;
+            margin-bottom: 45px;
+            font-size: 2.4rem;
+            font-weight: 700;
+            position: relative;
+        }
+        .section h2::after {
+            content: '';
+            display: block;
+            width: 70px;
+            height: 4px;
+            background: #e4002b;
+            margin: 8px auto 0;
+            border-radius: 2px;
+        }
+
+
+        /* About Us Section */
+        .about-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+        }
+        .about-content img {
+            max-width: 100%;
+            border-radius: 8px;
+            flex: 1 1 400px;
+        }
+        .about-text {
+            flex: 1 1 300px;
+        }
+
+        /* Services Section */
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .service-item {
+            text-align: center;
+            padding: 25px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .service-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+        }
+        .service-item h4 {
+            color: #1a2533;
+            font-size: 1.3rem;
+            margin-top: 0;
+        }
+
+        /* Testimonials Section */
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .testimonial-card {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-left: 5px solid #e4002b;
+            border-radius: 5px;
+        }
+        .testimonial-card p {
+            font-style: italic;
+        }
+        .testimonial-card footer {
+            text-align: right;
+            font-weight: bold;
+            color: #555;
+            margin-top: 10px;
+        }
+
+        /* Team Section */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+        .team-member h4 {
+            margin-bottom: 5px;
+            color: #333;
+        }
+        .team-member p {
+            margin-top: 0;
+            color: #777;
+        }
+        
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 30px;
+            align-items: flex-start;
+        }
+        .contact-info p {
+            margin: 15px 0;
+            font-size: 1.1rem;
+        }
+        .contact-info strong {
+            color: #e4002b;
+        }
+        .map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* Footer */
+        .main-footer {
+            text-align: center;
+            padding: 2rem;
+            background: #1a2533;
+            color: white;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            header h1 { font-size: 2.2rem; }
+            .section h2 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body id="home">
+
+    <!-- Header -->
+    <header>
+        <h1>Swapnpurti Cars Pvt. Ltd.</h1>
+        <p>A Trusted Name For Your Dream Car</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#team">Our Team</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content Container -->
+    <div class="container">
+    
+        <!-- About Us Section -->
+        <section id="about" class="section">
+            <h2>About Us</h2>
+            <div class="about-content">
+                <img src="img/1.jpg" width="150px" height="350px" alt="Swapnapurti Cars Showroom Image">
+                <div class="about-text">
+                    <p>Welcome to <strong>Swapnpurti Cars Pvt. Ltd.</strong>, your premier destination for high-quality pre-owned vehicles and comprehensive car care services in Pune. Incorporated on December 30, 2022, we are dedicated to making your car ownership experience seamless and satisfying. We pride ourselves on transparent dealings, exceptional customer service, and a deep passion for automobiles. Our expert team is here to help you find the perfect vehicle that fits your needs and budget from our wide selection of certified cars.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <h2>Our Services</h2>
+            <div class="service-grid">
+                <div class="service-item">
+                    <h4>Pre-Owned Car Sales</h4>
+                    <p>We offer a diverse inventory of certified and thoroughly inspected pre-owned cars to ensure quality and reliability.</p>
+                </div>
+                <div class="service-item">
+                    <h4>Multi-Brand Car Workshop</h4>
+                    <p>Our state-of-the-art workshop services all major car brands, providing expert care for every vehicle.</p>
+                </div>
+                 <div class="service-item">
+                    <h4>Repair & Maintenance</h4>
+                    <p>From routine check-ups to complex repairs, our skilled technicians handle everything to keep your car in top condition.</p>
+                </div>
+                 <div class="service-item">
+                    <h4>Denting & Painting</h4>
+                    <p>We provide professional denting and painting services to restore your car's appearance to its original glory.</p>
+                </div>
+                <div class="service-item">
+                    <h4>Easy Finance Options</h4>
+                    <p>We assist with hassle-free financing solutions to make your car buying process smooth and affordable.</p>
+                </div>
+                <div class="service-item">
+                    <h4>Car Insurance</h4>
+                    <p>Get the best insurance plans for your vehicle with our guidance and support, ensuring complete peace of mind.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="section">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>"Great and transparent service... Definitely visit for excellent offers. The most delighted customer."</p>
+                    <footer>- Vishal Bamni</footer>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Good service. Staff is well-experienced and expert. Best delivery experience. Best service center."</p>
+                    <footer>- Virendra Chawat</footer>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Good service, genuine products, timely updates on car service, value for money... Recommended for trust... Good job by the Swapnpurti Team.... Best Wishes."</p>
+                    <footer>- Virendra Koyande</footer>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Team Section -->
+        <section id="team" class="section">
+            <h2>Our Leadership</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <h4>Mr. Ketan Uttam Parge</h4>
+                    <p>Director</p>
+                </div>
+                <div class="team-member">
+                    <h4>Mr. Deepak Shankarrao Khirid</h4>
+                    <p>Director</p>
+                </div>
+                <div class="team-member">
+                    <h4>Mr. Narayan Suresh Walhekar</h4>
+                    <p>Director</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2>Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p><strong>Address:</strong><br>Gat No. 277/1, Gorhe Bk, Near Grampanchayat, Pune, Maharashtra, India - 411025.</p>
+                    <p><strong>Email:</strong><br><a href="mailto:deepak11khirid@gmail.com" style="color:#e4002b; text-decoration: none;">deepak11khirid@gmail.com</a></p>
+                     <p><strong>Timings:</strong><br>Open Today · Closes 7 PM</p>
+                    <p>We invite you to visit our showroom and experience the Swapnpurti Cars difference.</p>
+                </div>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.801642234551!2d73.76013931489163!3d18.44754798745262!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2953265555555%3A0x6b245a16d8e20f01!2sSwapnapurti%20Cars%20Pvt.%20Ltd.!5e0!3m2!1sen!2sin!4v1675253813352!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p>&copy; 2025 Swapnpurti Cars Private Limited. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
